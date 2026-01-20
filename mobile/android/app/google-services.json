@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "361461148830",
+    "project_id": "project-44f9e",
+    "storage_bucket": "project-44f9e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:361461148830:android:c12a9066eab1fc6e62df8f",
+        "android_client_info": {
+          "package_name": "com.example.kelompokmobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANFwh4zPI3CBe83nhx-jH6g-rIKyrKTDQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:361461148830:android:c0b015b812aafdac62df8f",
+        "android_client_info": {
+          "package_name": "com.example.latihanutsmobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANFwh4zPI3CBe83nhx-jH6g-rIKyrKTDQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:361461148830:android:b1d3360e5d53555362df8f",
+        "android_client_info": {
+          "package_name": "com.example.mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANFwh4zPI3CBe83nhx-jH6g-rIKyrKTDQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
